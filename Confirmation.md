@@ -23,7 +23,7 @@ Are you sure you want to do this? [y/N]
 $ y
 ```
 
-Using confirmation with other commands. See [[Multiple-line commands]]
+Using confirmation with other commands. See [[Controlling Execution]]
 ```
 $ ahoy confirm "Delete your /tmp directory?" && \
   rm -rf /tmp/* || \
