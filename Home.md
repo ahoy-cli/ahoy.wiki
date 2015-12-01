@@ -7,3 +7,4 @@ Welcome to the ahoy wiki!
 * [[Confirmation]]
 * [[Docker]]
 * [[Multiple line commands]]
+* [[Overriding exiting commands]]
