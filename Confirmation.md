@@ -25,8 +25,10 @@ $ y
 
 Using confirmation with other commands
 ```
-$ ahoy confirm "Are you sure you want to delete your /tmp directory?" && rm -rf /tmp/* || echo "Skipping..."
-  Are you sure you want to do this? [y/N]
+$ ahoy confirm "Delete your /tmp directory?" && \
+  rm -rf /tmp/* || \
+  echo "Skipping..."
+  Delete your /tmp directory? [y/N]
 $ n # (or anything besides y)
   Skipping...
 ```
