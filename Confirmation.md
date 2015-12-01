@@ -23,7 +23,7 @@ Are you sure you want to do this? [y/N]
 $ y
 ```
 
-Using confirmation with other commands
+Using confirmation with other commands. Note that in bash, `&&` means continue if success (exit 0), `;` means always run the next command, and `||` means to run the next command if the previous one failed. (exit non-zero)
 ```
 $ ahoy confirm "Delete your /tmp directory?" && \
   rm -rf /tmp/* || \
