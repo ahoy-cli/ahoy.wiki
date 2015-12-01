@@ -6,12 +6,13 @@ You can control execution of multiple bash commands with a single ahoy command l
 
 Example:
 
-Using confirmation with other commands. See [[Multiple-line commands]]
-```
-$ ahoy confirm "Delete your /tmp directory?" && \
-  rm -rf /tmp/* || \
-  echo "Skipping..."
-  Delete your /tmp directory? [y/N]
-$ n # (or anything besides y)
-  Skipping...
+```Yaml
+...
+  commands:
+    only-run-1-2-and-4:
+      cmd: |
+        echo "1 - If this passes" &&
+        echo "2 - Then do this" ||
+        echo "3 - Or do this if 1 or 2 fails (returns non-zero)" ;
+        echo "4 - Do this no matter what"
 ```
