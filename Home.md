@@ -1,9 +1,8 @@
 Welcome to the ahoy wiki!
 
 
-
 ##Ahoy command snippets examples
-
+* [[Basic Tips and Troubleshooting]]
 * [[Confirmation]]
 * [[Controlling Execution]]
 * [[Docker]]
