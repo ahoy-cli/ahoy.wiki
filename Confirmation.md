@@ -14,6 +14,11 @@ Confirmation allows you to specify a string to prompt the user with and then con
         fi
 ```
 
+or shorter
+
+```
+```
+
 ### Examples
 
 Simple confirmation
