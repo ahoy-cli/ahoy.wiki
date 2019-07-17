@@ -1,7 +1,6 @@
 Welcome to the ahoy wiki!
 
-
-##Ahoy command snippets examples
+## Ahoy command snippets examples
 * [[Basic Tips and Troubleshooting]]
 * [[Confirmation]]
 * [[Controlling Execution]]
@@ -10,7 +9,7 @@ Welcome to the ahoy wiki!
 * [[Overriding exiting commands]]
 
 ## Basics
-The simplest way to start using ahoy is to create a basic .ahoy.yml file in your current directory like so:
+The simplest way to start using ahoy is to create a basic `.ahoy.yml` file in your current directory like so:
 ```Yaml
 ahoyapi: v1
 usage: DKAN cli app for development using ahoy.
@@ -80,13 +79,15 @@ Are you sure you want to know? [y/N] n
 OK, you don't want to know, skipping...
 ```
 
-##Importing commands from other ahoy files.
+## Importing commands from other ahoy files.
 
 Another powerful feature is importing commands from other files.
-###Subcommands
-Ahoy allows you to import an entire yml file full of commands by using `import: relative path to file` instead of `cmd`. This is useful to organize commands into groups.
-###Direct import
-You can also import single commands by calling ahoy and setting the path of the .ahoy file you want to use using the -f flag.
+
+### Subcommands
+Ahoy allows you to import an entire `.yml` file full of commands by using `import: relative path to file` instead of `cmd`. This is useful to organize commands into groups.
+
+### Direct import
+You can also import single commands by calling ahoy and setting the path of the .ahoy file you want to use using the `-f` flag.
 ```Yaml
 #sub.ahoy.yml
 ahoyapi: v1
