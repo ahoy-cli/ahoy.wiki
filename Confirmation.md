@@ -14,9 +14,13 @@ Confirmation allows you to specify a string to prompt the user with and then con
         fi
 ```
 
-or shorter
+or as a one-liner:
 
-```
+```Yaml
+...
+  commands:
+    confirm:
+    cmd: read -r -p "${@} [y/N] " response; [ ${response} = "y" ]
 ```
 
 ### Examples
