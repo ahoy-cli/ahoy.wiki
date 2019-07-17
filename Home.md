@@ -7,6 +7,7 @@ Welcome to the ahoy wiki!
 * [[Docker]]
 * [[Multiple line commands]]
 * [[Overriding exiting commands]]
+* [[Loading environment variables from .env files]]
 
 ## Basics
 The simplest way to start using ahoy is to create a basic `.ahoy.yml` file in your current directory like so:
