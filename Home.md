@@ -4,9 +4,7 @@ Welcome to the ahoy wiki!
 * [[Basic Tips and Troubleshooting]]
 * [[Confirmation]]
 * [[Controlling Execution]]
-* [[Docker]]
 * [[Multiple line commands]]
-* [[Overriding exiting commands]]
 
 ## Basics
 The simplest way to start using ahoy is to create a basic `.ahoy.yml` file in your current directory like so:
